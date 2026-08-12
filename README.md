@@ -1,0 +1,2 @@
+# prime-number-checker
+A C++ program to check whether a positive integer is prime or not.
